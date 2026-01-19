@@ -1,0 +1,348 @@
+/* Jadwal (Detail Orderan) Page Styles */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0;
+}
+
+.header-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    color: #9ca3af;
+}
+
+.header-search input {
+    padding: 10px 12px 10px 40px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 320px;
+    transition: all 0.3s ease;
+}
+
+.header-search input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Jadwal Table Container */
+.jadwal-table-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.jadwal-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.jadwal-table thead {
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.jadwal-table thead th {
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: capitalize;
+}
+
+.jadwal-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s ease;
+}
+
+.jadwal-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.jadwal-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.jadwal-table tbody td {
+    padding: 16px;
+    font-size: 14px;
+    color: #374151;
+    vertical-align: middle;
+}
+
+/* ID Column */
+.order-id-cell {
+    font-weight: 600;
+    color: #6b7280;
+}
+
+/* Paket Column with Icon */
+.paket-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.paket-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+.paket-name {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+/* Customer Name */
+.customer-name {
+    color: #374151;
+}
+
+/* Tipe Column */
+.tipe-cell {
+    color: #6b7280;
+}
+
+/* Tanggal Column */
+.tanggal-cell {
+    color: #374151;
+    white-space: nowrap;
+}
+
+/* Jumlah Peserta */
+.peserta-cell {
+    color: #374151;
+}
+
+/* Driver Column */
+.driver-cell {
+    color: #374151;
+    font-weight: 500;
+}
+
+/* Deposit Column */
+.deposit-cell {
+    font-weight: 600;
+    color: #1f2937;
+    white-space: nowrap;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-terjadwal {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.status-ditolak {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.status-selesai {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.status-dibatalkan {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.status-menunggu {
+    background: #e5e7eb;
+    color: #6b7280;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #9ca3af;
+}
+
+.empty-state svg {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    color: #d1d5db;
+}
+
+.empty-state h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #6b7280;
+    margin: 0 0 8px 0;
+}
+
+.empty-state p {
+    font-size: 14px;
+    color: #9ca3af;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+    .jadwal-table-container {
+        overflow-x: auto;
+    }
+    
+    .jadwal-table {
+        min-width: 1200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .page-header h1 {
+        font-size: 24px;
+    }
+    
+    .header-search {
+        width: 100%;
+    }
+    
+    .header-search input {
+        width: 100%;
+    }
+    
+    .jadwal-table {
+        min-width: 1000px;
+    }
+}
+
+/* Animation for rows */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.jadwal-table tbody tr {
+    animation: fadeInUp 0.3s ease;
+}
+
+/* Action Buttons (optional for future) */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-action {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-view {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.btn-view:hover {
+    background: #3b82f6;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-edit {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.btn-edit:hover {
+    background: #10b981;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-delete {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-delete:hover {
+    background: #ef4444;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Filter/Sort Section (optional) */
+.filter-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    font-size: 14px;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+}
+
+.filter-btn.active {
+    background: #3b82f6;
+    border-color: #3b82f6;
+    color: white;
+}
